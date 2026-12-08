@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thanushree's student portfolio showcasing programming, projects, and learning goals.">
+  <title>Thanushree | CSE Portfolio</title>
+  <style>
+    :root {
+      --navy: #102a43;
+      --blue: #2563eb;
+      --light-blue: #eff6ff;
+      --text: #243b53;
+      --muted: #627d98;
+      --white: #ffffff;
+      --border: #d9e2ec;
+      --shadow: 0 12px 30px rgba(16, 42, 67, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: #f8fbff;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      max-width: 1080px;
+      margin: auto;
+      padding: 14px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .brand { color: var(--navy); font-weight: 800; font-size: 1.15rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: var(--text); font-size: 0.94rem; font-weight: 600; }
+
+    main { max-width: 1080px; margin: auto; padding: 0 22px 60px; }
+    .hero {
+      margin: 42px 0 34px;
+      padding: 58px 48px;
+      border-radius: 22px;
+      color: var(--white);
+      background: linear-gradient(130deg, #102a43, #2563eb);
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: #dbeafe;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+    }
+    h1 { margin: 0; font-size: clamp(2.3rem, 6vw, 4rem); line-height: 1.12; }
+    .hero p { max-width: 650px; color: #eaf2ff; font-size: 1.08rem; }
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 11px 18px;
+      border-radius: 9px;
+      background: var(--white);
+      color: var(--navy);
+      font-weight: 700;
+    }
+    section { margin-top: 48px; scroll-margin-top: 88px; }
+    h2 { margin: 0 0 18px; color: var(--navy); font-size: 1.8rem; }
+    .intro { max-width: 760px; color: var(--muted); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+    .card h3 { margin: 0 0 8px; color: var(--navy); }
+    .card p { margin: 0 0 12px; color: var(--muted); }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tag {
+      padding: 8px 13px;
+      border-radius: 999px;
+      color: #1e40af;
+      background: var(--light-blue);
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .goal {
+      padding: 22px;
+      border-left: 4px solid var(--blue);
+      border-radius: 10px;
+      background: var(--light-blue);
+    }
+    footer {
+      margin-top: 54px;
+      padding: 24px 22px;
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 700px) {
+      .nav { align-items: flex-start; flex-direction: column; }
+      nav { gap: 12px; }
+      .hero { padding: 38px 25px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home">Thanushree</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#goals">Goals</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">B.Tech Computer Science &amp; Engineering · REVA University</p>
+      <h1>Hello, I'm Thanushree.</h1>
+      <p>
+        I am a third-semester CSE student interested in programming, technology,
+        and software development. I enjoy learning, solving problems, and
+        building practical projects.
+      </p>
+      <a class="button" href="#projects">Explore My Projects</a>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p class="intro">
+        I am continuously developing my technical and problem-solving skills
+        through programming practice, academic activities, and hands-on projects.
+        This portfolio documents some of the work I have completed and the goals
+        I am working toward.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects &amp; Learning Activities</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Hello World – C Programming</h3>
+          <p>A C programming activity focused on creating, compiling, and running a basic program.</p>
+          <a href="https://github.com/Thanushree-debug/Portfolio-Building-" target="_blank" rel="noopener noreferrer">View GitHub repository →</a>
+        </article>
+
+        <article class="card">
+          <h3>Pair Programming Collaboration</h3>
+          <p>Collaborated with Varshini using Visual Studio Live Share and added a <code>greet()</code> function to a C program. Explored GitLens for tracking code changes.</p>
+          <a href="https://github.com/Thanushree-debug/R25EF293" target="_blank" rel="noopener noreferrer">View collaboration repository →</a>
+        </article>
+
+        <article class="card">
+          <h3>LeetCode Solutions in C</h3>
+          <p>A collection of problem-solving practice organised into topic folders, with explanations and progress tracking.</p>
+          <a href="https://github.com/Thanushree-debug/leetcode-solutions" target="_blank" rel="noopener noreferrer">View LeetCode repository →</a>
+        </article>
+
+        <article class="card">
+          <h3>IPL Ticket Booking Website</h3>
+          <p>A responsive ticket-booking website project developed using React, Vite, and Supabase.</p>
+        </article>
+
+        <article class="card">
+          <h3>Construction Project Website</h3>
+          <p>A website project developed using HTML, CSS, and JavaScript.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="tag-list" aria-label="Technical skills">
+        <span class="tag">C</span>
+        <span class="tag">Java</span>
+        <span class="tag">Python</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">React</span>
+        <span class="tag">SQL</span>
+        <span class="tag">Git</span>
+        <span class="tag">GitHub</span>
+      </div>
+    </section>
+
+    <section id="goals">
+      <h2>Learning Goals</h2>
+      <div class="goal">
+        My current goal is to strengthen my computer science fundamentals,
+        improve my programming and problem-solving abilities, and prepare for
+        GATE CSE 2028. I aim to pursue an M.Tech degree at an IIT.
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="intro">
+        You can explore my coding practice and projects through my
+        <a href="https://github.com/Thanushree-debug" target="_blank" rel="noopener noreferrer">GitHub profile</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Thanushree · Student Portfolio</p>
+  </footer>
+</body>
+</html>
